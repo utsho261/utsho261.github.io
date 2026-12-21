@@ -31,7 +31,7 @@ const journey: RouteStop[] = [
   {
     id: '03',
     tag: 'ACADEMIC DEGREE',
-    year: '2021 — 2026',
+    year: '2023 — 2026',
     title: 'B.SC. IN COMPUTER SCIENCE & ENGINEERING',
     organization: 'BANGLADESH UNIVERSITY OF BUSINESS AND TECHNOLOGY (BUBT)',
     description: 'Graduated with a CGPA of 3.75/4.00. Served as SDP-400 Lead for CampusConnect and was an active member of the Competitive Programming Squad.',
