@@ -129,7 +129,7 @@ export const AboutSection: React.FC = () => {
               className="text-xs sm:text-sm md:text-[14.5px] font-light text-[var(--text-secondary)] leading-[1.85] tracking-wide mb-10 max-w-xl"
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
-              I'm <span className="text-[var(--accent-gold)] font-medium">Utsho Roy</span>, a Junior Backend Developer and Computer Science undergraduate at Bangladesh University of Business and Technology (BUBT). I specialize in architecting high-throughput RESTful APIs with Python, Django 5, and Django REST Framework, paired with optimized PostgreSQL databases. Passionate about query optimization (achieving 35% faster response times), database indexing, and secure role-based access control (RBAC). With 154+ algorithmic problems solved on Codeforces, I bring strong CS foundations and clean OOP architecture to production software systems.
+              I'm <span className="text-[var(--accent-gold)] font-medium">Utsho Roy</span>, a Junior Backend Developer and recent B.Sc. in Computer Science &amp; Engineering graduate from Bangladesh University of Business and Technology (BUBT), graduating with a CGPA of 3.75/4.00. I specialize in architecting high-throughput RESTful APIs with Python, Django 5, and Django REST Framework, paired with optimized PostgreSQL databases. Passionate about query optimization (achieving 35% faster response times), database indexing, and secure role-based access control (RBAC). With 154+ algorithmic problems solved on Codeforces, I bring strong CS foundations and clean OOP architecture to production software systems.
             </motion.p>
 
             {/* Concise 4-Item Achievement Metrics Grid */}
@@ -201,7 +201,7 @@ export const AboutSection: React.FC = () => {
                   B.SC.
                 </span>
                 <span className="text-[9.5px] font-medium tracking-[0.18em] uppercase text-[var(--text-secondary)] mt-1.5">
-                  CSE at BUBT
+                  CSE, BUBT • CGPA 3.75
                 </span>
               </div>
             </motion.div>
