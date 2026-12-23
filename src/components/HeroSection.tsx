@@ -141,14 +141,14 @@ export const HeroSection: React.FC = () => {
                 className="text-[3.2rem] xs:text-6xl sm:text-7xl md:text-8xl lg:text-[7.2rem] xl:text-[7.8rem] tracking-tight uppercase leading-[0.88] sm:leading-[0.83]"
                 style={{ fontFamily: "'Bebas Neue', sans-serif" }}
               >
-                {/* Line 1: I ARCHITECT */}
+                {/* Line 1: I BUILD */}
                 <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#FFFFFF] via-[#E2D9D0] to-[#9C7F62] drop-shadow-[0_4px_25px_rgba(0,0,0,0.9)]">
-                  I ARCHITECT
+                  I BUILD
                 </span>
 
-                {/* Line 2: SCALABLE & */}
+                {/* Line 2: SCALABLE */}
                 <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#D4AF37] to-[#8C6D4F] drop-shadow-[0_4px_25px_rgba(0,0,0,0.9)]">
-                  SCALABLE &amp;
+                  SCALABLEamp;
                 </span>
 
                 {/* Line 3: BACKEND APIS */}
@@ -164,7 +164,7 @@ export const HeroSection: React.FC = () => {
                 className="text-[10px] sm:text-[11.5px] md:text-xs font-semibold tracking-[0.2em] sm:tracking-[0.28em] uppercase text-[#C5B8AB]"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                PYTHON &amp; DJANGO REST SPECIALIST <span className="text-[#D4AF37] mx-1 font-bold">•</span> POSTGRESQL &amp; QUERY OPTIMIZATION <span className="text-[#D4AF37] mx-1 font-bold">•</span> API ARCHITECTURE
+                PYTHON &amp; DJANGO REST SPECIALIST <span className="text-[#D4AF37] mx-1 font-bold">•</span> POSTGRESQL &amp; QUERY OPTIMIZATION <span className="text-[#D4AF37] mx-1 font-bold">•</span> API BUILDURE
               </p>
             </motion.div>
 
