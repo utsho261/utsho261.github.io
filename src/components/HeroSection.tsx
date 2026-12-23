@@ -38,7 +38,7 @@ export const HeroSection: React.FC = () => {
   const [copiedEmail, setCopiedEmail] = useState(false);
 
   const handleCopyEmail = () => {
-    navigator.clipboard.writeText('utshoroy5@gmail.com');
+    navigator.clipboard.writeText('utshoroy261@gmail.com');
     setCopiedEmail(true);
     setTimeout(() => setCopiedEmail(false), 2200);
   };
