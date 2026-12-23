@@ -414,7 +414,7 @@ export const ProjectsSection: React.FC = () => {
             className="inline-flex items-center space-x-3 px-8 py-4 border border-[var(--border-highlight)]/60 bg-[var(--bg-surface)] hover:border-[var(--border-highlight)] text-[var(--text-primary)] text-xs font-semibold tracking-[0.25em] uppercase transition-all duration-300 shadow-[var(--card-shadow)] cursor-pointer"
             style={{ fontFamily: "'Montserrat', sans-serif" }}
           >
-            <span>{showArchive ? 'COLLAPSE REPOSITORY ARCHIVE' : 'EXPLORE ALL 16+ REPOSITORIES'}</span>
+            <span>{showArchive ? 'COLLAPSE REPOSITORY ARCHIVE' : 'EXPLORE ALL REPOSITORIES'}</span>
             <span className="text-sm transform transition-transform duration-300">
               {showArchive ? '↑' : '↓'}
             </span>
