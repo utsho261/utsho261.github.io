@@ -58,7 +58,7 @@ const journey: RouteStop[] = [
     year: '2019 — 2021',
     title: 'HIGHER SECONDARY CERTIFICATE (HSC) — SCIENCE',
     organization: 'COLLECTORATE PUBLIC COLLEGE, NILPHAMARI',
-    description: 'Graduated in Science division with a strong academic foundation in mathematics, analytical physics, and computing logic.',
+    description: 'Graduated in Science division with GPA 4.33/5.00 and a strong academic foundation in mathematics, analytical physics, and computing logic.',
   },
 ];
 
