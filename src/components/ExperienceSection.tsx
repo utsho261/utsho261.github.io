@@ -15,8 +15,8 @@ const journey: RouteStop[] = [
   {
     id: '01',
     tag: 'PROJECT EXPERIENCE',
-    year: 'JAN 2024 — PRESENT',
-    title: 'BACKEND DEVELOPER',
+    year: 'MAY 2026 — AUG 2026',
+    title: 'LEAD BACKEND DEVELOPER',
     organization: 'CAMPUSCONNECT PROJECT',
     description: 'Developed the backend REST API for a university platform using Django 5.1 and Django REST Framework. Implemented secure user login and role-based permissions using SimpleJWT. Designed PostgreSQL database models and optimized queries, making API response times 35% faster.',
   },
