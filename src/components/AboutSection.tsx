@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { motion, useMotionValue, useTransform, useSpring } from 'framer-motion';
 import type { Variants } from 'framer-motion';
-import aboutImg from '../assets/Utsho_Roy_Job_Photo_2026-12-27_Final_600x600.jpg';
+import aboutImg from '../assets/about.png';
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
@@ -268,7 +268,7 @@ export const AboutSection: React.FC = () => {
                   height={992}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-auto aspect-square max-h-[460px] object-cover object-center  contrast-[1.08] group-hover:grayscale-0 group-hover:contrast-100 transition-all duration-700 ease-out"
+                  className="w-full h-auto aspect-[1084/992] max-h-[460px] object-cover object-center  contrast-[1.08] group-hover:grayscale-0 group-hover:contrast-100 transition-all duration-700 ease-out"
                   style={{ transform: 'translateZ(20px)' }}
                 />
 
