@@ -148,7 +148,7 @@ export const HeroSection: React.FC = () => {
 
                 {/* Line 2: SCALABLE */}
                 <span className="block text-transparent bg-clip-text bg-gradient-to-b from-[#F7E7C4] via-[#D4AF37] to-[#8C6D4F] drop-shadow-[0_4px_25px_rgba(0,0,0,0.9)]">
-                  SCALABLEamp;
+                  SCALABLE
                 </span>
 
                 {/* Line 3: BACKEND APIS */}
@@ -164,7 +164,7 @@ export const HeroSection: React.FC = () => {
                 className="text-[10px] sm:text-[11.5px] md:text-xs font-semibold tracking-[0.2em] sm:tracking-[0.28em] uppercase text-[#C5B8AB]"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                PYTHON &amp; DJANGO REST SPECIALIST <span className="text-[#D4AF37] mx-1 font-bold">•</span> POSTGRESQL &amp; QUERY OPTIMIZATION <span className="text-[#D4AF37] mx-1 font-bold">•</span> API BUILDURE
+                PYTHON & DJANGO REST SPECIALIST <span className="text-[#D4AF37] mx-1 font-bold">•</span> POSTGRESQL & QUERY OPTIMIZATION <span className="text-[#D4AF37] mx-1 font-bold">•</span> API BUILDURE
               </p>
             </motion.div>
 
@@ -175,7 +175,7 @@ export const HeroSection: React.FC = () => {
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
               <p>
-                Recent B.Sc. in CSE graduate from <span className="text-white font-medium">BUBT</span> (CGPA 3.75/4.00) seeking a Junior Backend Developer or Engineering Intern position.
+                Recent B.Sc. in CSE graduate from <span className="text-white font-medium">BUBT</span> (CGPA 3.75/4.00) seeking internship or Junior Backend Developer opportunities.
               </p>
               <p>
                 Skilled in designing high-throughput RESTful APIs using Python, Django, DRF, and PostgreSQL. Experienced in database indexing, query optimization (achieving 35% speedup), SimpleJWT auth, and solving 154+ algorithmic problems on Codeforces.
@@ -309,7 +309,7 @@ export const HeroSection: React.FC = () => {
                       DATABASE OPTIMIZATION
                     </span>
                     <span className="text-xs text-[#E8DFD8] font-medium">
-                      PostgreSQL Indexing &amp; Query Tuning
+                      PostgreSQL Indexing & Query Tuning
                     </span>
                   </div>
                   <span 
@@ -324,7 +324,7 @@ export const HeroSection: React.FC = () => {
                 <div className="p-3 rounded border border-[rgba(212,175,55,0.18)] bg-white/[0.02] hover:bg-white/[0.04] hover:border-[#D4AF37]/40 transition-all flex items-center justify-between">
                   <div>
                     <span className="text-[9px] font-mono text-[#C5B8AB] block uppercase tracking-wider">
-                      PROBLEM SOLVING &amp; CS LOGIC
+                      PROBLEM SOLVING & CS LOGIC
                     </span>
                     <span className="text-xs text-[#E8DFD8] font-medium">
                       Algorithms on Codeforces (@UtshoRoy)
@@ -342,10 +342,10 @@ export const HeroSection: React.FC = () => {
                 <div className="p-3 rounded border border-[rgba(212,175,55,0.18)] bg-white/[0.02] hover:bg-white/[0.04] hover:border-[#D4AF37]/40 transition-all flex items-center justify-between">
                   <div>
                     <span className="text-[9px] font-mono text-[#C5B8AB] block uppercase tracking-wider">
-                      AUTHENTICATION &amp; SECURITY
+                      AUTHENTICATION & SECURITY
                     </span>
                     <span className="text-xs text-[#E8DFD8] font-medium">
-                      Stateless SimpleJWT &amp; 4-Tier RBAC
+                      Stateless SimpleJWT & 4-Tier RBAC
                     </span>
                   </div>
                   <span 
@@ -362,7 +362,7 @@ export const HeroSection: React.FC = () => {
                 <span className="px-2 py-0.5 rounded border border-[#D4AF37]/30 bg-[#D4AF37]/10 text-[#D4AF37] hover:border-[#D4AF37] transition-colors cursor-default">POSTGRESQL</span>
                 <span className="px-2 py-0.5 rounded border border-[#D4AF37]/30 bg-[#D4AF37]/10 text-[#D4AF37] hover:border-[#D4AF37] transition-colors cursor-default">SIMPLEJWT</span>
                 <span className="px-2 py-0.5 rounded border border-[#D4AF37]/30 bg-[#D4AF37]/10 text-[#D4AF37] hover:border-[#D4AF37] transition-colors cursor-default">4-TIER RBAC</span>
-                <span className="px-2 py-0.5 rounded border border-white/10 bg-white/5 text-[#C5B8AB] hover:text-white transition-colors cursor-default">REDIS &amp; CELERY</span>
+                <span className="px-2 py-0.5 rounded border border-white/10 bg-white/5 text-[#C5B8AB] hover:text-white transition-colors cursor-default">REDIS & CELERY</span>
                 <span className="px-2 py-0.5 rounded border border-white/10 bg-white/5 text-[#C5B8AB] hover:text-white transition-colors cursor-default">REST APIS</span>
               </div>
             </div>
