@@ -27,7 +27,7 @@ const flagshipProjects: Project[] = [
     title: 'CampusConnect',
     category: 'FULL-STACK UNIVERSITY PLATFORM (SDP-400 LEAD)',
     description:
-      'Decoupled university community platform engineered as a BUBT SDP-400 course capstone project. Features a high-throughput Django 5.1 & DRF backend with React frontend. Implemented secure user authentication and role-based permissions using SimpleJWT, and designed PostgreSQL database models with query optimization making API response times 35% faster.',
+      'University community platform led as Lead Backend Developer (May-Aug 2026). Django/DRF REST APIs with PostgreSQL; API response time improved by 35%. Live demo: https://campusconnect-ruddy-xi.vercel.app/',
     githubUrl: 'https://github.com/utsho261/CampusConnect',
     tech: [
       'Django 5.1',
@@ -54,11 +54,11 @@ const flagshipProjects: Project[] = [
     githubUrl: 'https://github.com/utsho261/hospital_management',
     tech: [
       'Python',
-      'Django 5.x',
+      'Django 6',
       'Django REST Framework',
       'SimpleJWT',
       '4-Tier RBAC',
-      'PostgreSQL / MySQL',
+      'PostgreSQL',
       'Postman API Docs',
     ],
     metrics: [
@@ -98,21 +98,19 @@ const flagshipProjects: Project[] = [
     githubUrl: 'https://github.com/utsho261/bloghub',
     tech: [
       'Python',
-      'Django',
-      'PostgreSQL',
-      'Django ORM',
+      'Django', 'SQLite', 'User Auth', 'CRUD',
       'Bootstrap 5',
       'Django Auth',
     ],
     metrics: [
       { label: 'ARCHITECTURE', value: 'Django MVT + REST' },
-      { label: 'DATABASE', value: 'PostgreSQL Relational Schema' },
+      { label: 'DATABASE', value: 'SQLite Relational Schema' },
       { label: 'AUTH', value: 'Session & User Permissions' },
     ],
   },
   {
     number: '05',
-    title: 'Town Crier BD',
+    title: 'Town Crier BD (Capstone)',
     category: 'REAL-TIME CLOUD & GEO-ALERT PLATFORM',
     description:
       'Hyperlocal emergency notification and community announcement broadcasting platform for Bangladesh. Features Google Maps proximity pinning, Cloudinary API real-time media CDN, live community chat via Firebase Realtime Database, and instant push broadcasts via Firebase Cloud Messaging.',
@@ -127,11 +125,11 @@ const flagshipProjects: Project[] = [
     ],
     metrics: [
       { label: 'GEO-LOCATION', value: 'Google Maps API Pinning' },
-      { label: 'BROADCAST', value: 'Instant FCM Push Alerts' },
+      { label: 'BROADCAST', value: 'Instant FCM Pu' },
       { label: 'MEDIA CDN', value: 'Cloudinary CDN Integration' },
     ],
   },
-];
+{ number: '06', title: 'Blood Bank Management System (BBMS)', category: 'DESKTOP APPLICATION (PYTHON & MYSQL)', description: 'Blood bank management system with a donor registry, blood-group stock tracking, and emergency patient request handling, built with Python, MySQL, OOP and a Tkinter GUI.', githubUrl: 'https://github.com/utsho261/BBMS', tech: ['Python', 'MySQL', 'OOP', 'Tkinter GUI'], metrics: [ { label: 'DONORS', value: 'Donor Registry' }, { label: 'STOCK', value: 'Blood-Group Stock' }, { label: 'REQUESTS', value: 'Emergency Patient Requests' }, ], }, ];
 
 const archiveProjects: ArchiveProject[] = [
   {
@@ -160,7 +158,7 @@ const archiveProjects: ArchiveProject[] = [
   },
   {
     rank: '09',
-    title: 'Blood Bank Management System (BBMS)',
+    title: 'Town Crier BD (Capstone)',
     category: 'DESKTOP GUI SOFTWARE',
     description: 'Desktop software for donor registration, blood group inventory tracking, recipient requisition handling, and instant emergency contact filtering.',
     tech: ['Python', 'Tkinter GUI', 'SQLite Database'],
@@ -203,7 +201,7 @@ const archiveProjects: ArchiveProject[] = [
     title: 'Java Arcade Games Collection',
     category: '2D DESKTOP GAME LOOPS',
     description: 'Classic arcade games (Snake 2D, Flappy Bird clone, Tic-Tac-Toe) built with Java Swing graphics rendering, collision physics, and keyboard listeners.',
-    tech: ['Java', 'Java Swing', 'AWT', 'Multithreading', 'KeyListeners'],
+    tech: ['Python', 'Java Swing', 'AWT', 'Multithreading', 'KeyListeners'],
     githubUrl: 'https://github.com/utsho261/Java',
   },
   {
@@ -211,7 +209,7 @@ const archiveProjects: ArchiveProject[] = [
     title: 'Algorithms & Design Patterns',
     category: 'CS FOUNDATIONS & PROBLEM SOLVING',
     description: 'Implementations of graph search, dynamic programming, Greedy algorithms, and Gang of Four (GoF) design patterns (Factory, Singleton, Observer).',
-    tech: ['C++', 'Python', 'Java', 'DSA', 'GoF Patterns'],
+    tech: ['C++', 'Python', 'Python', 'DSA', 'GoF Patterns'],
     githubUrl: 'https://github.com/utsho261/Software-Design-Pattern',
   },
   {
