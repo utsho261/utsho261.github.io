@@ -164,7 +164,7 @@ export const HeroSection: React.FC = () => {
                 className="text-[10px] sm:text-[11.5px] md:text-xs font-semibold tracking-[0.2em] sm:tracking-[0.28em] uppercase text-[#C5B8AB]"
                 style={{ fontFamily: "'Montserrat', sans-serif" }}
               >
-                PYTHON & DJANGO REST SPECIALIST <span className="text-[#D4AF37] mx-1 font-bold">•</span> POSTGRESQL & QUERY OPTIMIZATION <span className="text-[#D4AF37] mx-1 font-bold">•</span> API BUILDURE
+                PYTHON & DJANGO REST SPECIALIST <span className="text-[#D4AF37] mx-1 font-bold">•</span> POSTGRESQL & QUERY OPTIMIZATION <span className="text-[#D4AF37] mx-1 font-bold">•</span> API BUILDER
               </p>
             </motion.div>
 
