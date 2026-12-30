@@ -175,7 +175,7 @@ export const HeroSection: React.FC = () => {
               style={{ fontFamily: "'Montserrat', sans-serif" }}
             >
               <p>
-                Recent B.Sc. in CSE graduate from <span className="text-white font-medium">BUBT</span> (CGPA 3.75/4.00) seeking internship or Junior Backend Developer opportunities.
+                Recent B.Sc. in CSE graduate from <span className="text-white font-medium">BUBT</span> (CGPA 3.80/4.00) seeking internship or Junior Backend Developer opportunities.
               </p>
               <p>
                 Skilled in designing high-throughput RESTful APIs using Python, Django, DRF, and PostgreSQL. Experienced in database indexing, query optimization (achieving 35% speedup), SimpleJWT auth, and solving 154+ algorithmic problems on Codeforces.
